@@ -23,7 +23,7 @@ namespace WebToBlob.Controllers
         {
             if (file != null && file.Length > 0)
             {
-                var result = await _azureBlobService.UploadFileAsync(file, "Projectcontainertest");
+                var result = await _azureBlobService.UploadFileAsync(file);
                 ViewBag.Message = "Upload successfully";
             }
             return View();
